@@ -1,0 +1,75 @@
+<div class="shell">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a routerLink="/user/home" class="brand">
+        <span class="brand-icon">🥛</span>
+        <div>
+          <span class="brand-name">SakasMilk</span>
+          <span class="user-badge">{{ userName }}</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a routerLink="/user/home" routerLinkActive="active">Home</a>
+        <a routerLink="/user/product" routerLinkActive="active">Product</a>
+        <a routerLink="/user/my-cart" routerLinkActive="active">My Cart ({{ cart.getCount() }})</a>
+        <a routerLink="/user/my-orders" routerLinkActive="active">My Orders</a>
+        <a routerLink="/user/subscription" routerLinkActive="active">Subscription</a>
+        <a routerLink="/user/offers" routerLinkActive="active">Offers</a>
+        <a routerLink="/user/checkout" routerLinkActive="active">Checkout</a>
+        <a routerLink="/user/payment" routerLinkActive="active">Payment</a>
+        <a routerLink="/user/feedback" routerLinkActive="active">Feedback</a>
+        <a routerLink="/user/contact-us" routerLinkActive="active">Contact Us</a>
+        <a routerLink="/user/profile" routerLinkActive="active">Profile</a>
+      </nav>
+
+      <div class="auth-btns">
+        <a routerLink="/user/logout" class="btn-solid">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="f-col">
+        <div class="f-brand">🥛 Sakas Milk Factory</div>
+        <p class="f-tag">Since 2010 &bull; Pure Milk... Healthy Life...</p>
+        <p class="f-desc">Order fresh milk &amp; dairy products, manage daily subscriptions, and track your orders.</p>
+      </div>
+      <div class="f-col">
+        <h4>Shopping</h4>
+        <ul>
+          <li><a routerLink="/user/home">Home</a></li>
+          <li><a routerLink="/user/product">Product</a></li>
+          <li><a routerLink="/user/my-cart">My Cart</a></li>
+          <li><a routerLink="/user/checkout">Checkout</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Account &amp; Plans</h4>
+        <ul>
+          <li><a routerLink="/user/my-orders">My Orders</a></li>
+          <li><a routerLink="/user/subscription">Subscription</a></li>
+          <li><a routerLink="/user/payment">Payment</a></li>
+          <li><a routerLink="/user/profile">Profile</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a routerLink="/user/offers">Offers</a></li>
+          <li><a routerLink="/user/feedback">Feedback</a></li>
+          <li><a routerLink="/user/contact-us">Contact Us</a></li>
+          <li><a routerLink="/user/logout">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Sakas Milk Factory — User Portal | Pure Milk... Healthy Life...
+    </div>
+  </footer>
+</div>

@@ -1,0 +1,16 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>My Profile</h1>
+    <p>View and update your account details</p>
+  </div>
+  <div class="card-box form-box">
+    <div *ngIf="msg" class="msg-ok">{{ msg }}</div>
+    <form (ngSubmit)="save()">
+      <div class="field"><label>Name</label><input type="text" [(ngModel)]="form.name" name="name" required></div>
+      <div class="field"><label>Email</label><input type="email" [(ngModel)]="form.email" name="email" readonly></div>
+      <div class="field"><label>Phone</label><input type="text" [(ngModel)]="form.phone" name="phone"></div>
+      <div class="field"><label>Delivery Address</label><textarea rows="3" [(ngModel)]="form.address" name="address"></textarea></div>
+      <button type="submit" class="btn-primary full">Update Profile</button>
+    </form>
+  </div>
+</div>

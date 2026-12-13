@@ -1,0 +1,15 @@
+<div class="dash">
+  <h1>Admin Dashboard</h1>
+  <p class="sub">Overview of Sakas Milk Factory customers, orders, sales, subscriptions, and feedback</p>
+
+  <div class="cards">
+    <a routerLink="/admin/total-customer" class="k"><span>Total Customer</span><h2>{{ totalCustomers }}</h2></a>
+    <a routerLink="/admin/total-order" class="k"><span>Total Order</span><h2>{{ totalOrders }}</h2></a>
+    <a routerLink="/admin/pending-orders" class="k warn"><span>Pending Orders</span><h2>{{ pendingOrders }}</h2></a>
+    <a routerLink="/admin/total-sales" class="k"><span>Total Sales</span><h2>₹{{ totalSales }}</h2></a>
+    <a routerLink="/admin/subscription" class="k"><span>Subscription</span><h2>{{ totalSubscriptions }}</h2></a>
+    <a routerLink="/admin/products" class="k"><span>Products</span><h2>{{ totalProducts }}</h2></a>
+    <a routerLink="/admin/payments" class="k"><span>Payments</span><h2>₹{{ totalSales }}</h2></a>
+    <a routerLink="/admin/feedback" class="k"><span>Feedback</span><h2>{{ totalFeedbacks }}</h2></a>
+  </div>
+</div>

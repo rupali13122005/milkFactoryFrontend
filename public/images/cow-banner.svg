@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c3e6fb"/>
+      <stop offset="68%" stop-color="#ebf7fe"/>
+      <stop offset="100%" stop-color="#9ad064"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" rx="22" fill="url(#sky)"/>
+  <ellipse cx="320" cy="345" rx="340" ry="60" fill="#7ab843"/>
+  <path d="M0 300 Q160 272 320 304 T640 296 L640 380 L0 380 Z" fill="#ffffff"/>
+  <rect x="195" y="112" width="128" height="172" rx="18" fill="#e5eef6" stroke="#14366b" stroke-width="4"/>
+  <rect x="215" y="96" width="88" height="18" rx="6" fill="#14366b"/>
+  <text x="259" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="22" fill="#14366b">Sakas</text>
+  <text x="259" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#1e90d6">Milk Factory</text>
+  <rect x="352" y="162" width="68" height="118" rx="12" fill="#ffffff" stroke="#1e90d6" stroke-width="3.5"/>
+  <path d="M356 205 H416 V274 H356 Z" fill="#dff2fd"/>
+  <ellipse cx="478" cy="175" rx="56" ry="66" fill="#ffffff" stroke="#14366b" stroke-width="4"/>
+  <circle cx="460" cy="168" r="5" fill="#14366b"/>
+  <circle cx="496" cy="168" r="5" fill="#14366b"/>
+  <ellipse cx="478" cy="204" rx="28" ry="18" fill="#f6c6d0" stroke="#14366b" stroke-width="3"/>
+</svg>

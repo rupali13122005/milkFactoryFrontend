@@ -1,0 +1,26 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>Payment</h1>
+    <p>View your payment transactions and pay pending bills</p>
+  </div>
+  <div *ngIf="msg" class="msg-ok">{{ msg }}</div>
+  <div class="card-box table-scroll">
+    <table class="data-table">
+      <thead>
+        <tr><th>Customer</th><th>Amount (₹)</th><th>Mode</th><th>Payment Status</th><th>Action</th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let o of orders">
+          <td>{{ o.userName }}</td>
+          <td><strong>₹{{ o.totalAmount }}</strong></td>
+          <td>{{ o.paymentMode }}</td>
+          <td><span [ngClass]="o.paymentStatus === 'Paid' ? 'badge-paid' : 'badge-pending'">{{ o.paymentStatus }}</span></td>
+          <td>
+            <button *ngIf="o.paymentStatus !== 'Paid'" class="btn-primary sm" (click)="payNow(o)">Pay Now (UPI)</button>
+            <span *ngIf="o.paymentStatus === 'Paid'">Completed</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

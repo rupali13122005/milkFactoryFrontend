@@ -1,0 +1,52 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>My Cart</h1>
+    <p>Review your selected milk and dairy items before checkout</p>
+  </div>
+
+  <div class="card-box" *ngIf="cart.getItems().length > 0; else emptyCart">
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr><th>Product</th><th>Unit</th><th>Price</th><th>Quantity</th><th>Total</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let item of cart.getItems()">
+            <td><strong>{{ item.product.name }}</strong></td>
+            <td>{{ item.product.unit }}</td>
+            <td>₹{{ item.product.price }}</td>
+            <td>
+              <button class="qty-btn" (click)="cart.updateQuantity(item.product.name, -1)">-</button>
+              <span class="qty-val">{{ item.quantity }}</span>
+              <button class="qty-btn" (click)="cart.updateQuantity(item.product.name, 1)">+</button>
+            </td>
+            <td><strong>₹{{ item.product.price * item.quantity }}</strong></td>
+            <td><button class="del-btn" (click)="cart.removeItem(item.product.name)">Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cart-summary">
+      <div>
+        <p>Subtotal: <strong>₹{{ cart.getSubtotal() }}</strong></p>
+        <p *ngIf="cart.getAppliedOffer().percent > 0" class="disc">
+          Offer ({{ cart.getAppliedOffer().code }}): -{{ cart.getAppliedOffer().percent }}%
+        </p>
+        <h3>Final Payable: ₹{{ cart.getFinalTotal() }}</h3>
+      </div>
+      <div class="cart-btns">
+        <a routerLink="/user/offers" class="btn-outline">Apply Offer</a>
+        <a routerLink="/user/checkout" class="btn-primary">Proceed to Checkout &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <ng-template #emptyCart>
+    <div class="card-box empty-box">
+      <h3>Your cart is empty</h3>
+      <p>Browse fresh milk and dairy products to add items.</p>
+      <a routerLink="/user/product" class="btn-primary">Browse Products</a>
+    </div>
+  </ng-template>
+</div>

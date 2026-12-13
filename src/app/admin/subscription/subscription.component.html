@@ -1,0 +1,19 @@
+<div class="card-box">
+  <h2>Customer Subscriptions ({{ subs.length }})</h2>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Customer</th><th>Milk Product</th><th>Plan</th><th>Liters/Day</th><th>Monthly (₹)</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let s of subs">
+          <td><strong>{{ s.userName }}</strong><br><small>{{ s.userEmail }}</small></td>
+          <td>{{ s.productName }}</td>
+          <td>{{ s.planType }}</td>
+          <td>{{ s.litersPerDay }} L</td>
+          <td>₹{{ s.monthlyAmount }}</td>
+          <td><span [ngClass]="s.status === 'Active' ? 'badge-paid' : 'badge-pending'">{{ s.status }}</span></td>
+          <td><button class="btn-primary sm" (click)="toggleStatus(s)">{{ s.status === 'Active' ? 'Pause' : 'Activate' }}</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

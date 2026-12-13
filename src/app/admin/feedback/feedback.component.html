@@ -1,0 +1,18 @@
+<div class="card-box">
+  <h2>Customer Feedback ({{ feedbacks.length }})</h2>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Customer</th><th>Email</th><th>Rating</th><th>Message</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let f of feedbacks">
+          <td><strong>{{ f.name }}</strong></td>
+          <td>{{ f.email }}</td>
+          <td>{{ f.rating }} / 5 ★</td>
+          <td>{{ f.message }}</td>
+          <td><span [ngClass]="f.status === 'Reviewed' ? 'badge-paid' : 'badge-pending'">{{ f.status || 'New' }}</span></td>
+          <td><button *ngIf="f.status !== 'Reviewed'" class="btn-primary sm" (click)="markReviewed(f)">Mark Reviewed</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

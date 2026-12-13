@@ -1,0 +1,9 @@
+.p-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.p-card { background: #fff; border: 1px solid #dce8f2; border-radius: 14px; overflow: hidden; }
+.p-card img { width: 100%; height: 180px; object-fit: cover; background: #eef7fd; }
+.p-body { padding: 16px; }
+.p-body h3 { color: #14366b; font-size: 17px; margin-bottom: 6px; }
+.p-body p { color: #5a718c; font-size: 13px; margin-bottom: 12px; }
+.p-foot { display: flex; justify-content: space-between; align-items: center; }
+.p-price { font-size: 16px; font-weight: 800; color: #1e90d6; }
+.sm { padding: 6px 14px; font-size: 12px; }

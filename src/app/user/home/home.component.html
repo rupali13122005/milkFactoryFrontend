@@ -1,0 +1,56 @@
+<section class="hero-band">
+  <div class="hero-container">
+    <div class="hero-left">
+      <div class="eyebrow">WELCOME TO SAKAS MILK FACTORY</div>
+      <h1>Pure Farm Milk<br>Delivered Daily!</h1>
+      <p class="hero-sub">
+        Since 2010 &bull; Pure Milk... Healthy Life... Shop fresh cow &amp; buffalo milk,
+        ghee, and daily dairy essentials at the best farm-direct prices.
+      </p>
+      <div class="hero-actions">
+        <a routerLink="/user/product" class="btn-primary">Explore Products &rarr;</a>
+        <a routerLink="/user/subscription" class="btn-secondary">Daily Subscription</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-img-card">
+        <img src="/images/farmer.jpg" alt="Sakas Milk Factory Fresh Dairy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-block">
+  <h2 class="sec-title">Shop by Category</h2>
+  <p class="sec-sub">100% tested, chilled, and hygienic dairy products from Sakas Milk Factory</p>
+
+  <div class="cat-grid">
+    <a routerLink="/user/product" class="cat-card" *ngFor="let c of categories">
+      <div class="cat-icon">{{ c.icon }}</div>
+      <h3>{{ c.title }}</h3>
+      <p>{{ c.desc }}</p>
+    </a>
+  </div>
+</section>
+
+<section class="section-block" *ngIf="featuredProducts.length > 0">
+  <h2 class="sec-title">Fresh Dairy Products</h2>
+  <p class="sec-sub">Direct from our chilling &amp; processing plant to your home</p>
+  <div *ngIf="addedMsg" class="msg-ok toast">{{ addedMsg }}</div>
+
+  <div class="prod-grid">
+    <div class="prod-card" *ngFor="let p of featuredProducts">
+      <img [src]="p.image || '/images/milk-pack.svg'" [alt]="p.name">
+      <div class="prod-info">
+        <span class="cat-pill">{{ p.category }}</span>
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.description }}</p>
+        <div class="prod-foot">
+          <strong>₹{{ p.price }} / {{ p.unit }}</strong>
+          <button type="button" class="btn-primary sm" (click)="add(p)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

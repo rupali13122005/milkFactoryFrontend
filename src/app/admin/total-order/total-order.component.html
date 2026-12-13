@@ -1,0 +1,17 @@
+<div class="card-box">
+  <h2>Total Order ({{ orders.length }})</h2>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Customer</th><th>Items</th><th>Amount (₹)</th><th>Payment</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let o of orders">
+          <td><strong>{{ o.userName }}</strong><br><small>{{ o.userEmail }}</small></td>
+          <td><div *ngFor="let it of o.items">{{ it.name }} &times; {{ it.quantity }}</div></td>
+          <td><strong>₹{{ o.totalAmount }}</strong></td>
+          <td>{{ o.paymentMode }} ({{ o.paymentStatus }})</td>
+          <td><span [ngClass]="o.orderStatus === 'Delivered' ? 'badge-paid' : 'badge-pending'">{{ o.orderStatus }}</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

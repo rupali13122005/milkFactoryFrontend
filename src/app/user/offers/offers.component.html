@@ -1,0 +1,14 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>Special Offers</h1>
+    <p>Apply coupon codes to get discounts in My Cart</p>
+  </div>
+  <div class="offer-grid">
+    <div class="offer-card" *ngFor="let o of offers">
+      <div class="code-badge">{{ o.code }}</div>
+      <h3>{{ o.title }}</h3>
+      <p>{{ o.desc }}</p>
+      <button type="button" class="btn-primary" (click)="apply(o.code, o.percent)">Apply {{ o.percent }}% Offer</button>
+    </div>
+  </div>
+</div>

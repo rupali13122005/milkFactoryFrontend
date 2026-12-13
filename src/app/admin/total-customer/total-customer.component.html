@@ -1,0 +1,16 @@
+<div class="card-box">
+  <h2>Total Customer ({{ customers.length }})</h2>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Address</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let c of customers">
+          <td><strong>{{ c.name }}</strong></td>
+          <td>{{ c.email }}</td>
+          <td>{{ c.phone || '-' }}</td>
+          <td>{{ c.address || '-' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

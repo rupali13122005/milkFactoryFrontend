@@ -1,0 +1,28 @@
+<div class="admin-shell">
+  <aside class="sidebar">
+    <div class="sb-head">
+      <div class="sb-logo">🥛 SakasMilk Admin</div>
+      <div class="sb-sub">{{ adminName }}</div>
+    </div>
+    <nav class="sb-nav">
+      <a routerLink="/admin/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/admin/total-customer" routerLinkActive="active">Total Customer</a>
+      <a routerLink="/admin/total-order" routerLinkActive="active">Total Order</a>
+      <a routerLink="/admin/pending-orders" routerLinkActive="active">Pending Orders</a>
+      <a routerLink="/admin/total-sales" routerLinkActive="active">Total Sales</a>
+      <a routerLink="/admin/subscription" routerLinkActive="active">Subscription</a>
+      <a routerLink="/admin/payments" routerLinkActive="active">Payments</a>
+      <a routerLink="/admin/products" routerLinkActive="active">Products</a>
+      <a routerLink="/admin/feedback" routerLinkActive="active">Feedback</a>
+      
+    </nav>
+  </aside>
+  <div class="admin-body">
+    <header class="topbar">
+      <span>Sakas Milk Factory — Admin Management Portal</span>
+      <button type="button" class="tb-out" (click)="logout()">Logout</button>
+    </header>
+    <div class="main-pad"><router-outlet></router-outlet></div>
+    <footer class="admin-foot">&copy; 2026 Sakas Milk Factory — Admin Panel | Pure Milk... Healthy Life...</footer>
+  </div>
+</div>

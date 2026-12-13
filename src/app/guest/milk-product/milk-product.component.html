@@ -1,0 +1,19 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>Milk Products</h1>
+    <p>Login or Register to add products to your cart</p>
+  </div>
+  <div class="p-grid">
+    <div class="p-card" *ngFor="let p of products">
+      <img [src]="getImage(p)" [alt]="p.name">
+      <div class="p-body">
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.description }}</p>
+        <div class="p-foot">
+          <span class="p-price">₹{{ p.price }} / {{ p.unit }}</span>
+          <a routerLink="/guest/login" class="btn-primary sm">Order</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,40 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>Checkout</h1>
+    <p>Confirm delivery address and payment method</p>
+  </div>
+
+  <div class="checkout-grid">
+    <div class="card-box">
+      <h3>Delivery Details</h3>
+      <div *ngIf="errMsg" class="msg-err">{{ errMsg }}</div>
+      <form (ngSubmit)="placeOrder()">
+        <div class="field"><label>Full Name</label><input type="text" [(ngModel)]="form.userName" name="userName" required></div>
+        <div class="field"><label>Email</label><input type="email" [(ngModel)]="form.userEmail" name="userEmail" required></div>
+        <div class="field"><label>Phone</label><input type="text" [(ngModel)]="form.phone" name="phone" required></div>
+        <div class="field"><label>Delivery Address</label><textarea rows="3" [(ngModel)]="form.address" name="address" required></textarea></div>
+        <div class="field">
+          <label>Payment Mode</label>
+          <select [(ngModel)]="form.paymentMode" name="paymentMode">
+            <option value="UPI">UPI (Instant Paid)</option>
+            <option value="Card">Debit / Credit Card</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary full">Confirm &amp; Place Order (₹{{ cart.getFinalTotal() }})</button>
+      </form>
+    </div>
+
+    <div class="card-box">
+      <h3>Order Summary</h3>
+      <div class="sum-row" *ngFor="let i of cart.getItems()">
+        <span>{{ i.product.name }} &times; {{ i.quantity }}</span>
+        <strong>₹{{ i.product.price * i.quantity }}</strong>
+      </div>
+      <div class="sum-total">
+        <span>Total Payable</span>
+        <strong>₹{{ cart.getFinalTotal() }}</strong>
+      </div>
+    </div>
+  </div>
+</div>

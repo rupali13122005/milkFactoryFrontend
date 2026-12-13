@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" rx="16" fill="#fef8e6"/>
+  <ellipse cx="200" cy="155" rx="95" ry="62" fill="#ffd54f" stroke="#14366b" stroke-width="3.5"/>
+  <rect x="148" y="88" width="104" height="30" rx="8" fill="#ffffff" stroke="#14366b" stroke-width="3"/>
+  <text x="200" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#14366b">SAKAS DAIRY</text>
+  <text x="200" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="15" fill="#14366b">Pure Ghee &amp; Paneer</text>
+</svg>

@@ -1,0 +1,16 @@
+.about-wrap { max-width: 1220px; margin: 0 auto; padding: 30px 20px 20px; }
+.banner-box { background: linear-gradient(135deg, #14366b 0%, #1e90d6 100%); color: #fff; border-radius: 18px; padding: 42px 28px; text-align: center; margin-bottom: 26px; }
+.since-pill { display: inline-block; background: rgba(255,255,255,0.18); padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; margin-bottom: 12px; }
+.banner-box h1 { font-size: 36px; font-weight: 800; margin-bottom: 10px; }
+.banner-box p { max-width: 720px; margin: 0 auto 20px; font-size: 15px; color: #e6f4fd; }
+.banner-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.btn-white { background: #fff; color: #14366b; padding: 11px 24px; border-radius: 8px; font-size: 14px; font-weight: 700; text-decoration: none; }
+.stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 26px; }
+.stat-card { background: #fff; border: 1px solid #dce8f2; border-top: 4px solid #1e90d6; border-radius: 14px; padding: 18px; text-align: center; }
+.stat-card h2 { font-size: 28px; color: #14366b; font-weight: 800; }
+.stat-card p { font-size: 13px; color: #5a718c; font-weight: 600; margin-top: 4px; }
+.vm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.vm-card { background: #fff; border: 1px solid #dce8f2; border-radius: 14px; padding: 22px; }
+.vm-icon { font-size: 28px; margin-bottom: 8px; }
+.vm-card h3 { color: #14366b; font-size: 18px; margin-bottom: 8px; }
+.vm-card p { color: #5a718c; font-size: 13px; line-height: 1.6; }

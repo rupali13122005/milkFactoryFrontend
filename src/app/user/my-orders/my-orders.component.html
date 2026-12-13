@@ -1,0 +1,24 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>My Orders</h1>
+    <p>Track all your dairy orders and delivery status</p>
+  </div>
+  <div class="card-box table-scroll">
+    <table class="data-table">
+      <thead>
+        <tr><th>Order Items</th><th>Address</th><th>Total (₹)</th><th>Payment</th><th>Order Status</th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let o of orders">
+          <td>
+            <div *ngFor="let it of o.items">{{ it.name }} ({{ it.quantity }} &times; ₹{{ it.price }})</div>
+          </td>
+          <td>{{ o.address }}</td>
+          <td><strong>₹{{ o.totalAmount }}</strong></td>
+          <td>{{ o.paymentMode }} ({{ o.paymentStatus }})</td>
+          <td><span [ngClass]="o.orderStatus === 'Delivered' ? 'badge-paid' : 'badge-pending'">{{ o.orderStatus }}</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

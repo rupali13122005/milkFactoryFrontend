@@ -1,0 +1,36 @@
+<section class="hero-band">
+  <div class="hero-container">
+    <div class="hero-left">
+      <div class="eyebrow">WELCOME TO SAKAS MILK FACTORY</div>
+      <h1>Pure Farm Milk<br>Delivered Daily!</h1>
+      <p class="hero-sub">
+        Since 2010 &bull; Pure Milk... Healthy Life... Shop fresh cow &amp; buffalo milk,
+        ghee, and daily dairy essentials at the best farm-direct prices.
+      </p>
+      <div class="hero-actions">
+        <a routerLink="/guest/milk-product" class="btn-primary">Explore Products &rarr;</a>
+        <a routerLink="/guest/farmer-registration" class="btn-secondary">Register Now</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-img-card">
+        <img src="/images/farmer.jpg" alt="Sakas Milk Factory Fresh Dairy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-block">
+  <h2 class="sec-title">Shop by Category</h2>
+  <p class="sec-sub">100% tested, chilled, and hygienic dairy products from Sakas Milk Factory</p>
+
+  <div class="cat-grid">
+    <a routerLink="/guest/milk-product" class="cat-card" *ngFor="let c of categories">
+      <div class="cat-icon">{{ c.icon }}</div>
+      <h3>{{ c.title }}</h3>
+      <p>{{ c.desc }}</p>
+    </a>
+  </div>
+</section>
+

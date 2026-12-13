@@ -1,0 +1,27 @@
+<div class="card-box">
+  <h2>Manage Products</h2>
+  <form (ngSubmit)="add()" class="g-form">
+    <div class="field"><label>Product Name</label><input type="text" [(ngModel)]="prod.name" name="name" required></div>
+    <div class="field"><label>Category</label><select [(ngModel)]="prod.category" name="category"><option value="Fresh Milk">Fresh Milk</option><option value="Ghee & Butter">Ghee &amp; Butter</option><option value="Paneer & Curd">Paneer &amp; Curd</option></select></div>
+    <div class="field"><label>Price (₹)</label><input type="number" [(ngModel)]="prod.price" name="price" required></div>
+    <div class="field"><label>Unit</label><input type="text" [(ngModel)]="prod.unit" name="unit" required></div>
+    <div class="field"><label>Fat %</label><input type="text" [(ngModel)]="prod.fatPercentage" name="fatPercentage"></div>
+    <div class="field end"><button type="submit" class="btn-primary">Add Product</button></div>
+  </form>
+
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Name</th><th>Category</th><th>Unit</th><th>Fat %</th><th>Price</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let p of products">
+          <td>{{ p.name }}</td>
+          <td>{{ p.category }}</td>
+          <td>{{ p.unit }}</td>
+          <td>{{ p.fatPercentage }}</td>
+          <td>₹{{ p.price }}</td>
+          <td><button class="del" (click)="del(p._id)">Delete</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+<div class="page-wrap">
+  <div class="top-row">
+    <div>
+      <h1>Dairy Products</h1>
+      <p>Select fresh milk &amp; dairy products and add to cart</p>
+    </div>
+    <a routerLink="/user/my-cart" class="btn-primary">Go to My Cart ({{ cart.getCount() }}) &rarr;</a>
+  </div>
+
+  <div *ngIf="msg" class="msg-ok">{{ msg }}</div>
+
+  <div class="p-grid">
+    <div class="p-card" *ngFor="let p of products">
+      <img [src]="getImage(p)" [alt]="p.name">
+      <div class="p-body">
+        <span class="pill">{{ p.category }} &bull; Fat {{ p.fatPercentage }}</span>
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.description }}</p>
+        <div class="p-foot">
+          <span class="price">₹{{ p.price }} / {{ p.unit }}</span>
+          <button type="button" class="btn-primary sm" (click)="addToCart(p)">+ Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

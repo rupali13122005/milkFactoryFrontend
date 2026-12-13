@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" rx="16" fill="#e6f4fd"/>
+  <rect x="135" y="42" width="130" height="196" rx="14" fill="#ffffff" stroke="#14366b" stroke-width="4"/>
+  <rect x="135" y="42" width="130" height="44" rx="12" fill="#1e90d6"/>
+  <text x="200" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#ffffff">SAKAS PURE</text>
+  <text x="200" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="16" fill="#14366b">100% MILK</text>
+  <text x="200" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#4b6584">Healthy Life</text>
+</svg>

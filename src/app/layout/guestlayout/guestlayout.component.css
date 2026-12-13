@@ -1,0 +1,28 @@
+.shell { min-height: 100vh; display: flex; flex-direction: column; }
+.top-nav { background: #ffffff; border-bottom: 1px solid #e4edf5; position: sticky; top: 0; z-index: 50; }
+.nav-inner { max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+.brand-icon { font-size: 24px; }
+.brand-name { font-size: 22px; font-weight: 800; color: #14366b; letter-spacing: -0.3px; }
+.nav-links { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.nav-links a { text-decoration: none; color: #2b4464; font-size: 14px; font-weight: 600; padding: 6px 4px; border-bottom: 2px solid transparent; }
+.nav-links a:hover, .nav-links a.active { color: #14366b; border-bottom-color: #14366b; }
+.auth-btns { display: flex; align-items: center; gap: 10px; }
+.btn-solid { text-decoration: none; background: #14366b; color: #ffffff; font-size: 14px; font-weight: 700; padding: 8px 20px; border-radius: 6px; border: 1.5px solid #14366b; }
+.btn-solid:hover { background: #0d2347; }
+.btn-outline { text-decoration: none; background: #ffffff; color: #14366b; font-size: 14px; font-weight: 700; padding: 8px 20px; border-radius: 6px; border: 1.5px solid #14366b; }
+.btn-outline:hover { background: #eef5fc; }
+.content { flex: 1; }
+.site-footer { background: #14366b; color: #e4f0fb; margin-top: 50px; }
+.footer-grid { max-width: 1240px; margin: 0 auto; padding: 44px 24px 32px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 28px; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 540px) { .footer-grid { grid-template-columns: 1fr; } }
+.f-brand { font-size: 20px; font-weight: 800; color: #ffffff; margin-bottom: 6px; }
+.f-tag { font-size: 13px; font-weight: 700; color: #7cc6f7; margin-bottom: 10px; }
+.f-desc { font-size: 13px; color: #c8def2; line-height: 1.6; }
+.f-col h4 { font-size: 15px; font-weight: 700; color: #ffffff; margin-bottom: 12px; }
+.f-col ul { list-style: none; display: grid; gap: 8px; }
+.f-col ul li a { text-decoration: none; color: #c8def2; font-size: 13px; }
+.f-col ul li a:hover { color: #ffffff; text-decoration: underline; }
+.f-contact li { font-size: 13px; color: #c8def2; }
+.footer-bottom { background: #0d2347; text-align: center; padding: 14px 20px; font-size: 13px; color: #b7d3ec; }

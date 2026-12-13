@@ -1,0 +1,16 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>Login</h1>
+    <p>Login to User or Admin portal</p>
+  </div>
+  <div class="card-box form-box">
+    <div *ngIf="infoMsg" class="msg-ok">{{ infoMsg }}</div>
+    <div *ngIf="errMsg" class="msg-err">{{ errMsg }}</div>
+    <form (ngSubmit)="login()">
+      <div class="field"><label>Email</label><input type="email" [(ngModel)]="form.email" name="email" required></div>
+      <div class="field"><label>Password</label><input type="password" [(ngModel)]="form.password" name="password" required></div>
+      <button type="submit" class="btn-primary full">Login</button>
+    </form>
+    <p class="note">User: farmer&#64;sakasmilk.com / user123 | Admin: admin&#64;sakasmilk.com / admin123</p>
+  </div>
+</div>

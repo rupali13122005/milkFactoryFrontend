@@ -1,0 +1,17 @@
+<div class="about-wrap">
+  <section class="banner-box">
+    <div class="since-pill">Since 2010 &bull; Pure Milk... Healthy Life...</div>
+    <h1>About Sakas Milk Factory</h1>
+    <p>Serving families since 2010 with 100% pure, fresh, and nutritious dairy products.</p>
+    <div class="banner-btns">
+      <a routerLink="/guest/farmer-registration" class="btn-primary">Register</a>
+      <a routerLink="/guest/login" class="btn-white">Login</a>
+    </div>
+  </section>
+  <section class="stats-row">
+    <div class="stat-card" *ngFor="let s of stats"><h2>{{ s.value }}</h2><p>{{ s.label }}</p></div>
+  </section>
+  <section class="vm-grid">
+    <div class="vm-card" *ngFor="let p of pillars"><div class="vm-icon">{{ p.icon }}</div><h3>{{ p.title }}</h3><p>{{ p.desc }}</p></div>
+  </section>
+</div>

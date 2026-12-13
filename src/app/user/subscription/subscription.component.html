@@ -1,0 +1,52 @@
+<div class="page-wrap">
+  <div class="heading-center">
+    <h1>Milk Subscription</h1>
+    <p>Subscribe for daily morning or evening doorstep milk delivery</p>
+  </div>
+
+  <div class="sub-grid">
+    <div class="card-box">
+      <h3>Start New Subscription</h3>
+      <div *ngIf="msg" class="msg-ok">{{ msg }}</div>
+      <form (ngSubmit)="subscribe()">
+        <div class="field">
+          <label>Select Milk</label>
+          <select [(ngModel)]="form.productName" name="productName">
+            <option value="Sakas Farm Fresh Cow Milk">Sakas Farm Fresh Cow Milk (₹58/L)</option>
+            <option value="Sakas Full Cream Buffalo Milk">Sakas Full Cream Buffalo Milk (₹72/L)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Delivery Plan</label>
+          <select [(ngModel)]="form.planType" name="planType">
+            <option value="Daily Morning">Daily Morning (6:30 AM)</option>
+            <option value="Daily Evening">Daily Evening (6:30 PM)</option>
+            <option value="Weekly">Weekly Plan</option>
+            <option value="Monthly">Monthly Plan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Liters Per Day</label>
+          <input type="number" min="1" max="20" [(ngModel)]="form.litersPerDay" name="litersPerDay" required>
+        </div>
+        <button type="submit" class="btn-primary full">Activate Subscription</button>
+      </form>
+    </div>
+
+    <div class="card-box table-scroll">
+      <h3>My Active Subscriptions</h3>
+      <table class="data-table">
+        <thead><tr><th>Milk</th><th>Plan</th><th>Liters/Day</th><th>Monthly (₹)</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr *ngFor="let s of list">
+            <td>{{ s.productName }}</td>
+            <td>{{ s.planType }}</td>
+            <td>{{ s.litersPerDay }} L</td>
+            <td>₹{{ s.monthlyAmount }}</td>
+            <td><span class="badge-paid">{{ s.status }}</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

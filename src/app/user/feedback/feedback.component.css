@@ -1,0 +1,7 @@
+.fb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 820px) { .fb-grid { grid-template-columns: 1fr; } }
+h3 { color: #14366b; margin-bottom: 14px; }
+.full { width: 100%; padding: 12px; }
+.fb-item { padding: 12px 0; border-bottom: 1px solid #e8f1f8; }
+.fb-item strong { color: #14366b; font-size: 14px; display: block; margin-bottom: 4px; }
+.fb-item p { color: #5a718c; font-size: 13px; }

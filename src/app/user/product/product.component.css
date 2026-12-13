@@ -1,0 +1,13 @@
+.top-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.top-row h1 { font-size: 28px; color: #14366b; }
+.top-row p { font-size: 14px; color: #5a718c; }
+.p-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.p-card { background: #fff; border: 1px solid #dce8f2; border-radius: 14px; overflow: hidden; }
+.p-card img { width: 100%; height: 180px; object-fit: cover; background: #eef7fd; }
+.p-body { padding: 16px; }
+.pill { display: inline-block; background: #e7f3fc; color: #14366b; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 12px; margin-bottom: 6px; }
+.p-body h3 { color: #14366b; font-size: 17px; margin-bottom: 6px; }
+.p-body p { color: #5a718c; font-size: 13px; margin-bottom: 12px; }
+.p-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #edf3f8; padding-top: 10px; }
+.price { font-size: 16px; font-weight: 800; color: #14366b; }
+.sm { padding: 7px 14px; font-size: 13px; }

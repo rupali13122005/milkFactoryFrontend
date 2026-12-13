@@ -1,0 +1,18 @@
+<div class="card-box">
+  <h2>Customer Payments</h2>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Customer</th><th>Email</th><th>Amount (₹)</th><th>Mode</th><th>Payment Status</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let o of orders">
+          <td>{{ o.userName }}</td>
+          <td>{{ o.userEmail }}</td>
+          <td><strong>₹{{ o.totalAmount }}</strong></td>
+          <td>{{ o.paymentMode }}</td>
+          <td><span [ngClass]="o.paymentStatus === 'Paid' ? 'badge-paid' : 'badge-pending'">{{ o.paymentStatus }}</span></td>
+          <td><button *ngIf="o.paymentStatus !== 'Paid'" class="btn-primary sm" (click)="markPaid(o)">Mark Paid</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
